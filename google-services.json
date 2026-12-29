@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "538037148226",
+    "project_id": "prince-growth-media",
+    "storage_bucket": "prince-growth-media.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:538037148226:android:82acbeba7536bc0896ebdb",
+        "android_client_info": {
+          "package_name": "com.princegrowthmedia.princeai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "538037148226-5mai6gc10dv200qolg3oprd4cooh54lt.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyANnZVzl3BjghsoVvbaTNvUzZibEoDXGWY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "538037148226-5mai6gc10dv200qolg3oprd4cooh54lt.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
